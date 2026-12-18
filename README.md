@@ -1,115 +1,70 @@
 # National Rail Data Analysis and Forecasting
 
-## Project Overview
+Author: **Paul Akinpelu** (Burton, United Kingdom)
 
-This project aims to analyze and forecast various aspects of National Rail operations using machine learning techniques. The dataset includes information on ticket purchases, journey details, delays, and other related features. The objectives include predicting journey delays, forecasting ticket sales, and deriving insights from the dataset.
+- Homepage: https://paulakinpelu.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=SHcDA0QAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0007-4489-5642
+- ResearchGate: https://www.researchgate.net/profile/Paul-Akinpelu
+- Academia.edu: https://salford.academia.edu/PaulAkinpelu
 
-## Dataset
+## Overview
 
-### Description
-The dataset contains 31,653 records with the following key columns:
+This project analyses and forecasts aspects of National Rail operations using machine learning. The dataset includes ticket purchases, journey details, delays and related features. Objectives include predicting journey delays, forecasting ticket sales and deriving insights from the dataset.
 
-- **Transaction ID**: Unique identifier for each transaction.
-- **Date of Purchase**: Date when the ticket was purchased.
-- **Time of Purchase**: Time when the ticket was purchased.
-- **Purchase Type**: Type of purchase (e.g., Online, Station).
-- **Payment Method**: Method of payment (e.g., Credit Card, Contactless).
-- **Railcard**: Type of railcard used (if any).
-- **Ticket Class**: Class of the ticket (e.g., Standard, First Class).
-- **Ticket Type**: Type of ticket (e.g., Advance, Anytime).
-- **Price**: Price of the ticket.
-- **Departure Station**: Station from which the journey starts.
-- **Arrival Destination**: Final destination of the journey.
-- **Date of Journey**: Scheduled date of the journey.
-- **Departure Time**: Scheduled departure time.
-- **Arrival Time**: Scheduled arrival time.
-- **Actual Arrival Time**: Actual time the train arrived.
-- **Journey Status**: Status of the journey (e.g., On Time, Delayed).
-- **Reason for Delay**: Reason for delay if the journey was delayed.
-- **Refund Request**: Whether a refund was requested.
+## Dataset (as stated)
 
-### File Information
+| Item | Stated value |
+|---|---|
+| File | `railway.csv` |
+| Records | 31,653 |
+| Key columns | Transaction ID, Date of Purchase, Time of Purchase, Purchase Type, Payment Method, Railcard, Ticket Class, Ticket Type, Price, Departure Station, Arrival Destination, Date of Journey, Departure Time, Arrival Time, Actual Arrival Time, Journey Status, Reason for Delay, Refund Request |
 
-- **Filename**: `railway.csv`
-- **Size**: 4.3 MB
-- **Number of Records**: 31,653
-- **Number of Columns**: 18
+## Repository structure
 
-## Project Steps
+| Path | Description |
+|---|---|
+| `railway.csv` | Dataset |
+| `requirements.txt` | Python dependencies |
+| `CITATION.cff` | Citation metadata |
+| `LICENSE` | MIT licence |
+| `results/` | Results tables and figures (stated values only) |
 
-### 1. Data Preprocessing
+## How to run
 
-- **Datetime Conversion**: Convert date and time columns into proper datetime formats.
-- **Missing Values**: Handle missing values, especially in columns like "Actual Arrival Time" and "Reason for Delay".
-- **Feature Engineering**: Create new features such as journey duration, day of the week, and delay status.
+```bash
+pip install -r requirements.txt
+python -c "import pandas as pd; df = pd.read_csv('railway.csv'); print(df.shape); print(df.columns.tolist())"
+```
 
-### 2. Exploratory Data Analysis (EDA)
+## Methods named in this project
 
-- Analyze ticket prices, delays, and correlations between features.
-- Visualize trends and patterns over time.
+| Area | Stated methods |
+|---|---|
+| Exploratory analysis | Descriptive statistics, time-series plots, station heatmaps, correlation matrix |
+| Delay prediction | Random Forest, Gradient Boosting, Logistic Regression; accuracy, precision, recall, F1-score, ROC-AUC |
+| Ticket-sales forecasting | ARIMA, SARIMA, Prophet, LSTM; MAE, RMSE, MAPE |
+| Clustering | K-Means, DBSCAN; silhouette score, Davies-Bouldin index |
 
-### 3. Modeling
+## Results
 
-#### A. Delay Prediction (Classification)
+| Item | Stated result |
+|---|---|
+| Dataset size | 31,653 records |
+| Quantitative model results | _To be added — no metric values were stated in this README; none have been invented. Please supply the model outputs to populate this table and any charts/figures._ |
 
-- **Models Used**: Random Forest, XGBoost, Logistic Regression.
-- **Metrics**: Accuracy, Precision, Recall, F1 Score.
+## Citation
 
-#### B. Ticket Sales Forecasting (Time Series Forecasting)
+Please cite this software using `CITATION.cff`, or:
 
-- **Models Used**: ARIMA, Facebook Prophet.
-- **Metrics**: Mean Absolute Error (MAE), Root Mean Square Error (RMSE).
+```bibtex
+@software{akinpelu_national_rail_forecasting,
+  author = {Akinpelu, Paul},
+  title = {National Rail Data Analysis and Forecasting},
+  url = {https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting}
+}
+```
 
-### 4. Model Evaluation
+## Licence
 
-- Split the dataset into training and test sets.
-- Evaluate models using appropriate metrics.
-- Fine-tune models based on performance.
-
-### 5. Results and Insights
-
-- Present findings from delay prediction and sales forecasting.
-- Discuss the most significant features influencing delays and sales.
-
-## Installation and Usage
-
-### Prerequisites
-
-- Python 3.x
-- Required Python libraries: `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `fbprophet`, `seaborn`
-
-### Installation
-
-1. Clone the repository.
-2. Install the required packages using pip:
-   ```sh
-   pip install -r requirements.txt
-   ```
-3. Place the `railway.csv` file in the project directory.
-
-### Running the Scripts
-
-1. **Preprocessing and EDA**:
-   ```sh
-   python preprocessing_eda.py
-   ```
-2. **Modeling and Forecasting**:
-   ```sh
-   python modeling_forecasting.py
-   ```
-
-## Contributing
-
-If you wish to contribute to this project, please fork the repository and create a pull request with detailed information about the changes.
-
-## License
-
-This project is licensed under the License - see the `License` https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting/blob/main/License for details.
-
-## Contact
-
-For any inquiries or support, please reach out to Paul AKinpelu at paulakinpelu@yahoo.com.
-
----
-
-This README file serves as a comprehensive guide to the project, detailing the steps involved, the tools used, and instructions for replicating the analysis and models.
+MIT — see `LICENSE`.
