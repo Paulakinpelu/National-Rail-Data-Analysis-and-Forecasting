@@ -61,7 +61,7 @@ Please cite this software using `CITATION.cff`, or:
 @software{akinpelu_national_rail_forecasting,
   author = {Akinpelu, Paul},
   title = {National Rail Data Analysis and Forecasting},
-  url = {https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting}
+  url = {https://github.com/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting}, doi = {10.5281/zenodo.25366733}
 }
 ```
 
