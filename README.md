@@ -68,3 +68,9 @@ Please cite this software using `CITATION.cff`, or:
 ## Licence
 
 MIT — see `LICENSE`.
+
+## Open in Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting/blob/main/National_Rail_Data_Analysis_and_Forecasting.ipynb)
+
+This badge opens the latest notebook from GitHub in Google Colab. To save changes back, use **File → Save a copy in GitHub** in Colab and choose this repository, so GitHub remains the single source of truth and duplicate Drive copies are avoided.
