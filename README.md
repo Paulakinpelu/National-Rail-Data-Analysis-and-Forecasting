@@ -68,3 +68,26 @@ Please cite this software using `CITATION.cff`, or:
 ## Licence
 
 MIT — see `LICENSE`.
+
+## Open in Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Paulakinpelu/National-Rail-Data-Analysis-and-Forecasting/blob/main/National_Rail_Data_Analysis_and_Forecasting.ipynb)
+
+This badge opens the latest notebook from GitHub in Google Colab. To save changes back, use **File → Save a copy in GitHub** in Colab and choose this repository, so GitHub remains the single source of truth and duplicate Drive copies are avoided.
+
+## Publication
+
+- Word count: 640 words
+- Coding: included
+- Visualisations: included
+- Records analysed (stated data): 31,653
+
+Word count visualisation (stated data only):
+
+```text
+640 words | ██████████████████████████████████████████████████
+```
+
+### Reference (APA 7th edition)
+
+Akinpelu, P. (2026). *National Rail data analysis and forecasting: A reproducible analysis of 31,653 records* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25366733
