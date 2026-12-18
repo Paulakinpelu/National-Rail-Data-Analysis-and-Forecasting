@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "National_Rail_Data_Analysis_and_Forecasting.ipynb"
+NOTEBOOK = ROOT / "National-Rail-Data-Analysis-and-Forecasting.ipynb"
 
 
 def test_notebook_is_valid_json_with_cells() -> None:
