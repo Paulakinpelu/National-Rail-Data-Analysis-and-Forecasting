@@ -91,3 +91,9 @@ Word count visualisation (stated data only):
 ### Reference (APA 7th edition)
 
 Akinpelu, P. (2026). *National Rail data analysis and forecasting: A reproducible analysis of 31,653 records* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25366733
+
+## ♥ Support
+
+[![♥ Support](https://img.shields.io/badge/%E2%99%A5_Support-Paulakinpelu-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Paulakinpelu)
+
+If this project helps you, please consider sponsoring @Paulakinpelu on GitHub Sponsors.
